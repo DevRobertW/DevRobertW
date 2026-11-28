@@ -1,32 +1,50 @@
-<h1 align="center">OI 👋 ,Me chamo Robert William</h1><h3 align="center">
-Apaixonado por tecnologias!! </h3>
+# Olá! 👋 Eu sou Robert William
 
-- Atualmente estou aprendendo **Python e Power BI**
-- Me pergunte sobre **Power Bi,e Python**
-- Você me acha através do e-mail 🌱 💬 📫 **rw.codemaster@outlook.com**
+### Desenvolvedor em formação | Tecnologia | Dados | Infraestrutura
 
+Sou um profissional com mais de **7 anos de experiência em operações e monitoramento**, atualmente direcionando minha carreira para a área de Tecnologia da Informação.
 
+Tenho interesse em tecnologia, análise de dados e desenvolvimento de soluções que contribuam para melhorar processos e transformar informações em resultados.
 
+### 🎓 Formação
 
+- Tecnólogo em Análise e Desenvolvimento de Sistemas.
+- Técnico em Redes de Computadores.
+- Estudante de Segurança da Informação.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/robertwilliam94" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/robertwilliam94/" height="30" width="40" /></a></p><h3 align="left">Idiomas e Ferramentas:</h3><p align="left">
+### 💻 Atualmente estudando
 
+- **Python:** lógica de programação e automação.
+- **Power BI:** análise e visualização de dados.
+- **Linux:** fundamentos e administração de sistemas.
+- **Segurança da Informação:** fundamentos de proteção e segurança digital.
 
+### 🚀 Áreas de interesse
 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+- Desenvolvimento e automação com Python.
+- Análise de dados e Business Intelligence.
+- Infraestrutura e administração de sistemas.
+- Linux e redes de computadores.
+- Segurança da Informação e novas tecnologias.
 
+### 🛠️ Tecnologias e Ferramentas
 
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,linux,git,github,vscode&theme=dark" />
+</div>
 
-<!---
-- 👋 Hi, I’m @DevRobertW
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+- Python
+- Power BI
+- Git e GitHub
+- Linux
 
+### 🤝 Vamos nos conectar?
 
-DevRobertW/DevRobertW is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 💼 [LinkedIn](https://www.linkedin.com/in/robertwilliam94/)
+- 📧 [E-mail](mailto:rw.codemaster@outlook.com)
+
+---
+
+⭐ *Este perfil reúne meus estudos, projetos e minha evolução na área de tecnologia.*
+
+**FOCO • ESTUDO • EVOLUÇÃO**
