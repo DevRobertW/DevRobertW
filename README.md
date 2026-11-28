@@ -2,7 +2,7 @@
 
 ### Desenvolvedor em formação | Tecnologia | Dados | Infraestrutura
 
-Sou um profissional com mais de **7 anos de experiência em operações e monitoramento**, atualmente direcionando minha carreira para a área de Tecnologia da Informação.
+Sou um profissional com mais de **10 anos de experiência em operações e monitoramento**, atualmente direcionando minha carreira para a área de Tecnologia da Informação.
 
 Tenho interesse em tecnologia, análise de dados e desenvolvimento de soluções que contribuam para melhorar processos e transformar informações em resultados.
 
